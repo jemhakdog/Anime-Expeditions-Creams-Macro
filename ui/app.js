@@ -2988,7 +2988,7 @@ function renderBlockRow(b, phase) {
          ondragstart="if (['INPUT','SELECT','BUTTON'].includes(event.target.tagName)) { event.preventDefault(); return false; } event.dataTransfer.setData('block-reorder', '${b.id}')"
          ondragover="onBlockRowDragOver(event, '${phase}', '${b.id}')"
          ondrop="onBlockDrop(event, '${phase}', '${b.id}')">
-      <span class="block-drag-handle">&#8942;&#8942;</span>
+      <span class="block-drag-handle" ondragstart="event.stopPropagation();" title="Drag to reorder">&#8942;&#8942;</span>
       <span class="block-label">${def.label}</span>
       ${inputs}
       ${extra}

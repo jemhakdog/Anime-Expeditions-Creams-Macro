@@ -743,6 +743,7 @@ h1, h2, h3, .brand-font { font-family: 'Sora', 'Inter', system-ui, sans-serif; }
   box-shadow: 0 0 10px -5px color-mix(in srgb, var(--blk, var(--brand)) 50%, transparent);
   transform: translateY(-1px);
 }
+.block-row:active { cursor: grabbing; }
 .block-row.drag-over { border-color: var(--brand); }
 .block-row.removing { opacity: 0; transform: translateX(14px) scale(0.97); }
 /* The pinned Walk Path row at the top of Pre Start: part of every routine,
@@ -765,7 +766,8 @@ h1, h2, h3, .brand-font { font-family: 'Sora', 'Inter', system-ui, sans-serif; }
   background: color-mix(in srgb, var(--amber) 12%, transparent);
   padding: 3px 8px; border-radius: 6px; flex-shrink: 0; cursor: default;
 }
-.block-drag-handle { color: var(--text-muted); font-size: 14px; flex-shrink: 0; }
+.block-drag-handle { color: var(--text-muted); font-size: 14px; flex-shrink: 0; cursor: grab; user-select: none; -webkit-user-select: none; }
+.block-drag-handle:active { cursor: grabbing; }
 .block-label { font-size: 12px; font-weight: 700; min-width: 118px; color: var(--blk, var(--text)); }
 .block-input {
   background: var(--bg-surface); border: 1px solid var(--border); border-radius: 5px;
